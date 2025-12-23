@@ -68,7 +68,6 @@ print(move(bike))
 
 
 from abc import ABC, abstractmethod
-import math
 
 
 class Shape(ABC):
@@ -91,11 +90,12 @@ class Circle(Shape):
         self.radius = radius
 
     def area(self):
-        return math.pi * self.radius ** 2
+        pi = 3.14
+        return pi * self.radius ** 2
 
 
 rect = Rectangle(10, 5)
 circle = Circle(7)
 
-print(rect.area())
-print(round(circle.area(), 2))
+print(rect.area())      # 50
+print(circle.area())    # ~153.86
